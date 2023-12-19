@@ -17,6 +17,10 @@
 * this is also a bullet 
 
 
+# links
+
+This site was built using [GitHub Pages](https://pages.github.com/).
+
 
 The background color is `#ffffff` for light mode and `#000000` for dark mode.
 
