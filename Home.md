@@ -13,3 +13,5 @@
 ```java
  System.out.println("Welcome to the java programming")
 ```
+- this is bullet symbol
+* this is also a bullet 
